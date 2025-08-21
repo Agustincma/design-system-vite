@@ -13,7 +13,7 @@ export const Button = ({ label, onClick }: ButtonProps) => {
         padding: "10px 20px",
         borderRadius: "8px",
         border: "none",
-        background: "#0070f3",
+        background: "red",
         color: "white",
         cursor: "pointer",
       }}
